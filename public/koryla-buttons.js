@@ -17,9 +17,9 @@ function brandButtons({ split, tweenTo }) {
     const ink = INK[getComputedStyle(b).backgroundColor]
     if (!ink || b.offsetHeight > 80) return false
     b.dataset.kink = ink
-    // corners only where there is room for them; --s is pinned for one frame so the first hover animates too
+    // the size picks the corner step (none under 32px); --s is pinned for one frame so the first hover animates too
     b.style.setProperty('--s', '0px')
-    b.dataset.kbtn = b.offsetHeight >= 48 ? 'lg' : 'sm'
+    b.dataset.kbtn = b.offsetHeight >= 48 ? 'lg' : b.offsetHeight >= 32 ? 'sm' : 'xs'
     b.offsetWidth
     b.style.removeProperty('--s')
     return true
