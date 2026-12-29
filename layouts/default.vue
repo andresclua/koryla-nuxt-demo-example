@@ -2,7 +2,7 @@
   <div>
     <nav class="nav">
       <a href="/" class="nav__brand">
-        <span class="nav__brand-name">Koryla</span>
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="nav__brand-name">koryla</span>
         <span class="nav__brand-sep">·</span>
         <span class="nav__brand-sub">Nuxt Demo</span>
       </a>

@@ -2,10 +2,10 @@
   <!-- Variant B: dark background -->
   <main v-if="isVariantB" :style="{ maxWidth: '720px', margin: '0 auto', padding: '80px 40px', background: '#0F2235', minHeight: '100vh' }">
     <div :style="sb.badge">EDGE EXPERIMENT · VARIANT B</div>
-    <h1 :style="{ fontSize: 'clamp(32px,5vw,48px)', fontWeight: 800, letterSpacing: '-1.5px', color: '#fff', marginBottom: '16px', lineHeight: 1.1 }">
+    <h1 :style="{ fontSize: 'clamp(32px,5vw,48px)', fontWeight: 600, letterSpacing: '-1.5px', color: '#fff', marginBottom: '16px', lineHeight: 1.1 }">
       You're on variant B.
     </h1>
-    <p :style="{ fontSize: '17px', color: '#94a3b8', lineHeight: 1.65, marginBottom: '40px' }">
+    <p :style="{ fontSize: '17px', color: '#A9B6C4', lineHeight: 1.65, marginBottom: '40px' }">
       You landed on <code :style="sb.code">/demo-edge</code>.
       The Nitro middleware routed you to this variant via <code :style="sb.code">event.context</code> — the URL in your browser never changed.
     </p>
@@ -13,11 +13,11 @@
       <p :style="sb.traceTitle">What happened server-side</p>
       <div v-for="(step, i) in stepsB" :key="i" :style="s.step">
         <span :style="sb.num">{{ i + 1 }}</span>
-        <p :style="{ fontSize: '14px', color: '#94a3b8', lineHeight: 1.5, margin: 0 }">{{ step }}</p>
+        <p :style="{ fontSize: '14px', color: '#A9B6C4', lineHeight: 1.5, margin: 0 }">{{ step }}</p>
       </div>
     </div>
     <a href="/thank-you" :style="s.btn">Trigger a conversion →</a>
-    <p :style="{ marginTop: '16px', fontSize: '12px', color: '#64748b' }">Clear your cookies and reload to try getting the control.</p>
+    <p :style="{ marginTop: '16px', fontSize: '12px', color: '#A9B6C4' }">Clear your cookies and reload to try getting the control.</p>
   </main>
 
   <!-- Control: light background -->
@@ -33,11 +33,11 @@
       <p :style="s.traceTitle">What happened server-side</p>
       <div v-for="(step, i) in stepsA" :key="i" :style="s.step">
         <span :style="s.num">{{ i + 1 }}</span>
-        <p :style="{ fontSize: '14px', color: '#4b5563', lineHeight: 1.5, margin: 0 }">{{ step }}</p>
+        <p :style="{ fontSize: '14px', color: '#3A4959', lineHeight: 1.5, margin: 0 }">{{ step }}</p>
       </div>
     </div>
     <a href="/thank-you" :style="s.btn">Trigger a conversion →</a>
-    <p :style="{ marginTop: '16px', fontSize: '12px', color: '#9ca3af' }">Clear your cookies and reload to try getting variant B.</p>
+    <p :style="{ marginTop: '16px', fontSize: '12px', color: '#5F6B79' }">Clear your cookies and reload to try getting variant B.</p>
   </main>
 </template>
 
@@ -65,22 +65,22 @@ const stepsB = [
 
 const s = {
   page:      { maxWidth: '720px', margin: '0 auto', padding: '80px 40px' },
-  badge:     { display: 'inline-block', background: '#F5EDE0', color: '#C96A3F', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' },
-  h1:        { fontSize: 'clamp(32px,5vw,48px)', fontWeight: 800, letterSpacing: '-1.5px', color: '#0F2235', marginBottom: '16px', lineHeight: 1.1 },
-  subtitle:  { fontSize: '17px', color: '#6b7280', lineHeight: 1.65, marginBottom: '40px' },
-  code:      { background: '#F5EDE0', padding: '2px 6px', borderRadius: '4px', fontSize: '14px' },
-  traceBox:  { background: '#F5EDE0', border: '1px solid #EAD9C4', borderRadius: '20px', padding: '28px', marginBottom: '32px' },
-  traceTitle:{ fontSize: '11px', fontWeight: 700, color: '#C96A3F', textTransform: 'uppercase' as const, letterSpacing: '.5px', marginBottom: '16px' },
+  badge:     { display: 'inline-block', background: '#F5EDE0', color: '#3D49C4', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: 0, marginBottom: '24px', letterSpacing: '.5px', fontFamily: 'Geist Mono, ui-monospace, monospace' },
+  h1:        { fontSize: 'clamp(32px,5vw,48px)', fontWeight: 600, letterSpacing: '-1.5px', color: '#0F2235', marginBottom: '16px', lineHeight: 1.1 },
+  subtitle:  { fontSize: '17px', color: '#4A5868', lineHeight: 1.65, marginBottom: '40px' },
+  code:      { background: '#F5EDE0', padding: '2px 6px', borderRadius: 0, fontSize: '14px' },
+  traceBox:  { background: '#F5EDE0', border: '1px solid #C7C4BE', borderRadius: 0, padding: '28px', marginBottom: '32px' },
+  traceTitle:{ fontSize: '11px', fontWeight: 700, color: '#3D49C4', textTransform: 'uppercase' as const, letterSpacing: '.5px', fontFamily: 'Geist Mono, ui-monospace, monospace', marginBottom: '16px' },
   step:      { display: 'flex', gap: '12px', alignItems: 'flex-start', marginBottom: '10px' },
-  num:       { width: '22px', height: '22px', borderRadius: '50%', background: '#FEF0E8', color: '#C96A3F', fontSize: '11px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' },
-  btn:       { display: 'inline-block', background: '#C96A3F', color: '#fff', padding: '12px 28px', borderRadius: '10px', fontWeight: 600, fontSize: '14px', textDecoration: 'none' },
+  num:       { width: '22px', height: '22px', borderRadius: '50%', background: '#E4E7FF', color: '#3D49C4', fontSize: '11px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' },
+  btn:       { display: 'inline-block', background: '#7C89FF', color: '#0F2235', padding: '12px 28px', borderRadius: 0, fontWeight: 600, fontSize: '14px', textDecoration: 'none' },
 }
 
 const sb = {
-  badge:     { display: 'inline-block', background: 'rgba(255,255,255,0.1)', color: '#94a3b8', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: '999px', marginBottom: '24px', letterSpacing: '.5px' },
-  code:      { background: 'rgba(255,255,255,0.1)', color: '#e2e8f0', padding: '2px 6px', borderRadius: '4px', fontSize: '14px' },
-  traceBox:  { background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '20px', padding: '28px', marginBottom: '32px' },
-  traceTitle:{ fontSize: '11px', fontWeight: 700, color: '#64748b', textTransform: 'uppercase' as const, letterSpacing: '.5px', marginBottom: '16px' },
-  num:       { width: '22px', height: '22px', borderRadius: '50%', background: 'rgba(255,255,255,0.1)', color: '#94a3b8', fontSize: '11px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' },
+  badge:     { display: 'inline-block', background: 'rgba(255,255,255,0.1)', color: '#A9B6C4', fontSize: '11px', fontWeight: 700, padding: '5px 12px', borderRadius: 0, marginBottom: '24px', letterSpacing: '.5px', fontFamily: 'Geist Mono, ui-monospace, monospace' },
+  code:      { background: 'rgba(255,255,255,0.1)', color: '#C7C4BE', padding: '2px 6px', borderRadius: 0, fontSize: '14px' },
+  traceBox:  { background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: 0, padding: '28px', marginBottom: '32px' },
+  traceTitle:{ fontSize: '11px', fontWeight: 700, color: '#A9B6C4', textTransform: 'uppercase' as const, letterSpacing: '.5px', fontFamily: 'Geist Mono, ui-monospace, monospace', marginBottom: '16px' },
+  num:       { width: '22px', height: '22px', borderRadius: '50%', background: 'rgba(255,255,255,0.1)', color: '#A9B6C4', fontSize: '11px', fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: '1px' },
 }
 </script>
