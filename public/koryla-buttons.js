@@ -3,8 +3,8 @@
 // A button is any link or button painted solid periwinkle or navy, whatever markup or classes it uses.
 function brandButtons({ split, tweenTo }) {
   if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return
-  // background → trail ink: navy on periwinkle, periwinkle on navy (hover shades included)
-  const INK = { 'rgb(124, 137, 255)': 'c', 'rgb(104, 117, 245)': 'c', 'rgb(15, 34, 53)': 'p', 'rgb(26, 53, 80)': 'p' }
+  // background → trail ink: navy on periwinkle, periwinkle on navy (hover shades and the amber accent included)
+  const INK = { 'rgb(124, 137, 255)': 'c', 'rgb(104, 117, 245)': 'c', 'rgb(15, 34, 53)': 'p', 'rgb(26, 53, 80)': 'p', 'rgb(245, 158, 11)': 'c' }
   const waving = new WeakSet()
   let last = ''
 
